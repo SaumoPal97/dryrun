@@ -142,7 +142,7 @@ window.addEventListener('hashchange', () => {
 // ------------------------------------------------------------------ views
 
 function deviceNote() {
-  if (forceCloud) {
+  if (forceCloud && window.top === window) {
     return `<div class="note"><p>Simulating a device without on-device AI, like a phone. Rehearsals go through Gemini in the cloud with names swapped for stand-ins first. <a href="./">Use this computer's model</a></p></div>`;
   }
   if (state.progress !== null) {
@@ -860,7 +860,8 @@ root.addEventListener('keydown', (ev) => {
 registerSW({ immediate: true });
 
 // ?device=cloud simulates a device without on-device AI (a phone, an older laptop),
-// so the cloud fallback can be tried and demoed on any machine.
+// so the cloud fallback can be tried and demoed on any machine. When embedded in a
+// phone-sized preview frame, the app shows exactly what a phone would.
 const forceCloud = new URLSearchParams(location.search).get('device') === 'cloud';
 simulateCloudOnly(forceCloud);
 
