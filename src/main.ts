@@ -690,8 +690,11 @@ root.addEventListener('click', async (ev) => {
 
     case 'mic': {
       if (state.stopMic) {
+        // Stop listening without redrawing, so the dictated words stay in the box.
         stopMic();
-        return render();
+        el.classList.remove('on');
+        el.textContent = 'Speak';
+        return;
       }
       const box = root.querySelector<HTMLTextAreaElement>('#say textarea')!;
       const before = box.value ? box.value.trimEnd() + ' ' : '';
