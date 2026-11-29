@@ -66,7 +66,7 @@ Other details:
 
 Rehearsals, scripts and cards are stored only in the browser (IndexedDB). There is no account and no server copy, on purpose.
 
-## Try it (for judges)
+## Try it
 
 1. Open https://dryrun-hybrid-13737.web.app in **desktop Chrome**.
 2. **For on-device inference:** Chrome needs its built-in model. In `chrome://flags`, enable **"Gemma 4 for Built-in AI"** (Gemini Nano 4) and relaunch. Dry Run shows a "Download it" button the first time; the model is a one-off download of about 4 GB. Chrome's hardware requirements for built-in AI apply.
@@ -111,9 +111,7 @@ src/
   store.ts      Local storage (IndexedDB)
 ```
 
-## Built during the hackathon
-
-All of Dry Run was built during the #BuildHybridAI submission period (November 2026). There is no pre-existing code.
+## Credits
 
 - **AI coding assistant:** built with Claude Code.
 - **Libraries:** `firebase` (AI Logic, App Check, Remote Config), `idb-keyval`, `vite`, `vite-plugin-pwa`, TypeScript.
