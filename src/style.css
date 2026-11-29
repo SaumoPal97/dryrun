@@ -19,6 +19,7 @@
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+.btn, .mic, .chip, .link { white-space: nowrap; }
 html { background: var(--paper); }
 body {
   margin: 0;
@@ -310,6 +311,9 @@ mark.pen.good { text-decoration: underline var(--pen-good); text-decoration-thic
   .pairs li { grid-template-columns: 1fr; gap: 2px; }
   .card { transform: none; }
   .line p { font-size: 1.12rem; }
+  .composer-row { gap: 10px; }
+  .aloud { font-size: 0.78rem; line-height: 1.2; }
+  .wrapup small { flex-basis: 100%; }
 }
 
 /* ---------- print: just the card ---------- */
