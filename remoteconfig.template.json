@@ -1,0 +1,14 @@
+{
+  "parameters": {
+    "cloud_model": {
+      "defaultValue": { "value": "gemini-3.5-flash-lite" },
+      "description": "Cloud Gemini model for the read-back and the phone fallback. Switch without redeploying if a model is slow or retired.",
+      "valueType": "STRING"
+    },
+    "coach_extra_guidance": {
+      "defaultValue": { "value": "" },
+      "description": "Optional extra instruction appended to the read-back prompt, for tuning the coaching tone without a redeploy.",
+      "valueType": "STRING"
+    }
+  }
+}
